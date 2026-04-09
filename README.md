@@ -2,6 +2,8 @@
 
 A simple drawing app that runs in the browser. No installs, no libraries — just open the file and start drawing.
 
+**[Try it live](https://aahmed1009.github.io/drawing/drawing.html)**
+
 ![Overview of the drawing tool](screenshots/overview.png)
 
 ## What you can do
