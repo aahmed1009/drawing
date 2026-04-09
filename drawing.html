@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Draw</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="toolbar">
+      <button class="btn active" data-t="select" onclick="setTool('select')">
+        ↖ Select
+      </button>
+      <button class="btn" data-t="rect" onclick="setTool('rect')">
+        ▭ Rect
+      </button>
+      <button class="btn" data-t="circle" onclick="setTool('circle')">
+        ◯ Circle
+      </button>
+      <button class="btn" data-t="poly" onclick="setTool('poly')">
+        ⬠ Polygon
+      </button>
+      <button class="btn" data-t="pen" onclick="setTool('pen')">✏ Pen</button>
+      <button class="btn" data-t="eraser" onclick="setTool('eraser')">
+        ⬜ Eraser
+      </button>
+      <div class="div"></div>
+      <button class="btn del" onclick="delSel()">🗑 Delete</button>
+      <button class="btn del" onclick="clearAll()">✕ Clear All</button>
+      <div class="div"></div>
+      <div class="clr">Fill <input type="color" id="fc" value="#5b8dee" /></div>
+      <div class="clr">
+        Border <input type="color" id="sc" value="#1a3060" />
+      </div>
+      <div class="div"></div>
+      <div class="size-wrap">
+        Size
+        <input type="range" id="bsize" min="1" max="50" value="3" />
+        <span id="bsize-val">3</span>
+      </div>
+    </div>
+    <div id="hint">
+      Click to select · Drag to move · Corner handles to resize · Delete key to
+      remove
+    </div>
+
+    <div id="main">
+      <div id="cwrap"><canvas id="cv"></canvas></div>
+      <div id="panel">
+        <div class="ph">Shapes</div>
+        <div id="slist"></div>
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
